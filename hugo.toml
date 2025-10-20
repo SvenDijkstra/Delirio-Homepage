@@ -1,0 +1,4 @@
+baseURL = 'https://delirio.nl/'
+languageCode = 'en-us'
+title = 'Delirio'
+theme = 'hugo-theme-terminal-4.2.3'
